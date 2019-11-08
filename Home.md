@@ -3,5 +3,6 @@
 ## tussr.me tussr.vip 域名被墙 大陆内无法访问 
 ## [tussr.pw](tussr.pw) 可用 
 ## [tussr.site](tussr.site) 可用
+## [tussr.cc](tussr.cc) 可用
 
  
