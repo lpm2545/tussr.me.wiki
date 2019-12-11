@@ -6,7 +6,6 @@
 
 可用域名 [tussr789.site](tussr789.site)
 
-可用域名 [tussr.life](tussr.life)
 ## [tussr.pw](tussr.pw)  墙
 ## [tussr.cc](tussr.cc) 墙
 ## [tussr.co](tussr.co) 墙
