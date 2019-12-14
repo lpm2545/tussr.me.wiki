@@ -1,14 +1,6 @@
 # 最新客服QQ：664479200
+# TG: (https://t.me/tussrvip)
 # 为避免域名被污染导致内部无法打开用户主页面板，现用 Github 发布最新地址请注意保存！
 # 保存此网页，即可获得__tussr__ 最新网页链接更新！谢谢大家！！
-
-可用域名 [tussr123.xyz](tussr123.xyz)
-
-可用域名 [tussr789.site](tussr789.site)
-
-## [tussr.pw](tussr.pw)  墙
-## [tussr.cc](tussr.cc) 墙
-## [tussr.co](tussr.co) 墙
-## [希望大家继续支持T云速☻](dfgdfggfdgdf.info) ☜我是可用域名
-
-                                                                    此文档案编辑：2019.12.11号
+# 可用域名[tuss.club](tuss.club)
+                                        2019.12.14
