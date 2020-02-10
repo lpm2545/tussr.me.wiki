@@ -5,9 +5,10 @@
 
 #国内可以访问的域名↓↓↓↓
 # 可用域名 [tussr.cn](tussr.cn)
-# 可用域名 [tussss.space](tussss.space)        别直接点,复制 用浏览器打开即可！！！
+# 可用域名 [tussss.space](tussss.space)        
 # 可用域名  [tussss.pw](tussss.pw)          
 # 可用域名 [tussss.xyz](tussss.xyz)
+#别直接点,复制 用浏览器打开即可！！！↑↑↑
 #疑似国内可用域名：tussr.top  55kkcloud.site  不定期可以访问！  
                   
 
