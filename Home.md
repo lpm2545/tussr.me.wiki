@@ -4,14 +4,12 @@
 ##  这个网站是一个发布地址，并不是换了网址，复制可用域名,用浏览器打开即可！
 
 #国内可以访问的域名↓↓↓↓
-# 可用域名 [tussr.cn](tussr.cn)
-# 可用域名 [tussss.space](tussss.space)     
-# 可用域名  [tussss.pw](tussss.pw)          
-# 可用域名 [tussss.xyz](tussss.xyz)
-# 别直接点,复制 用浏览器打开即可！！！ 4个 S
+# 可用域名 [http://tussr.top/](http://tussr.top/)
+# 可用域名     tussr.cn
+# 可用域名       
+# 可用域名 
 
-#疑似国内可用域名：tussr.top  55kkcloud.site  不定期可以访问！  
-                  
+
 
                                  注：给各位新老用户带来不便，理解万岁！ 
-                                                                          2020.2.10 
+                                                                          2020.8.10 
