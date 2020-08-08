@@ -5,7 +5,7 @@
 
 #国内可以访问的域名↓↓↓↓
 # 可用域名 [http://tussr.top/](http://tussr.top/)
-# 可用域名  [tussr.cn](http://tussr.cn/)      
+# 可用域名  [http://tussr.cn/](http://tussr.cn/)   
 # 可用域名 
 
 
