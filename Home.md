@@ -4,7 +4,7 @@
 
 ## 最新客服QQ：3198664227
 ## 国内可以访问的域名↓↓↓↓
-# 可用域名 [tussr.cn](http://tussr.cn/) 要hhttp访问才行-注意自己是不是https  删掉S即可
+# 可用域名 [tussr.cn](http://tussr.cn/) 要hhttp访问才行-如是https  删掉S即可！
 # 可用域名 [tussr.today](https://tussr.today/)
 # 可用域名 [tussr2203.fun](https://tussr2203.fun/)
 # 可用域名 [tussr.shop](https://tussr.shop/)
