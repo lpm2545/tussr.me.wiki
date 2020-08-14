@@ -5,8 +5,10 @@
 ## 最新客服QQ：3198664227
 ## 国内可以访问的域名↓↓↓↓
 # 可用域名 [tussr.cn](http://tussr.cn/)
-# 可用域名 [https://tussr2203.fun/](tussr2203.fun) 
-#可用域名 [https://tussr.today/](tussr.today)
+# 可用域名 [tussr.today](https://tussr.today/)
+# 可用域名 [https://tussr.today/](tussr.today)
+# 可用域名 [tussr.shop](https://tussr.shop/)
+
   
 # 打不开的网址 有3种情况： 1，浏览没有缓存，有点慢，请清理缓存，即可访问！
                          2，不要用自带的浏览器，浏览器性能差，推荐：谷歌-火狐浏览器等...
